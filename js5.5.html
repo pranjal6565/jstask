@@ -1,0 +1,80 @@
+
+<html>
+<head>
+<script>
+// add function
+function add()
+{
+//window .alert("hlo");
+
+var first=document.getElementById("a").value;
+//window.alert("first");
+var second=document.getElementById("b").value;
+//window.alert("second")
+var sum=parseInt(first)+parseInt(second);
+//window.alert("Sum = "+sum)
+document.getElementById("res").value=sum;
+}
+
+//sub function
+function sub()
+{
+//window .alert("hi");
+var first=document.getElementById("a").value;
+//window.alert("first");
+var second=document.getElementById("b").value;
+//window.alert("second")
+var sub=first-second;
+//window.alert("Sub = "+sub)
+document.getElementById("res").value=sub;
+}
+
+//mult function
+function Mult()
+{
+//window .alert("hi");
+var first=document.getElementById("a").value;
+//window.alert("first");
+var second=document.getElementById("b").value;
+//window.alert("second");
+var mult=first*second;
+//window.alert("Mult = "+mult);
+document.getElementById("res").value=mult;
+}
+
+//div function
+function Div()
+{
+//window .alert("hi");
+var first=document.getElementById("a").value;
+//window.alert("first");
+var second=document.getElementById("b").value;
+//window.alert("second")
+var div=first/second;
+//window.alert("Div = "+div)
+document.getElementById("res").value=div;
+}
+</script>
+</head>
+<body>
+<table>
+<tr>
+<td>Enter first no.</td>
+<td><input type="text" id="a"/></td>
+</tr>
+<tr>
+<td>Enter second no.</td>
+<td><input type="text" id="b"/></td>
+</tr>
+<table>
+<br/>
+<input type="button" value="+" onclick="add()"/>
+<input type="button" value="-" onclick="sub()"/>
+<input type="button" value="x" onclick="Mult()"/>
+<input type="button" value="/" onclick="Div()"/>
+<br/>
+<br/>
+<input type="text" id="res"/>
+
+</body
+</html>
